@@ -1293,5 +1293,71 @@
     "source": "IATA cargo",
     "domain": "theaviationhub.co.uk",
     "date": "20261207"
+  },
+  "20261208-1": {
+    "title": "Menzies completes global rollout of MACH cargo platform with Uganda launch",
+    "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
+    "domain": "groundhandlinginternational.com",
+    "date": "20261208"
+  },
+  "20261208-2": {
+    "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
+    "source": "\"airspace closure\"",
+    "domain": "wzdm.com",
+    "date": "20261208"
+  },
+  "20261208-3": {
+    "title": "Qatar Airways operates limited flights to and from Doha",
+    "source": "\"airspace closure\"",
+    "domain": "safariindia.com",
+    "date": "20261208"
+  },
+  "20261208-4": {
+    "title": "Air traffic resumes at Riyadh airport after temporary suspension",
+    "source": "\"airspace closure\"",
+    "domain": "en.royanews.tv",
+    "date": "20261208"
+  },
+  "20261208-5": {
+    "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261208"
+  },
+  "20261208-6": {
+    "title": "Xeneta: Is lower global airfreight growth in November the first sign of a weakening market?",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261208"
+  },
+  "20261208-7": {
+    "title": "Air cargo rates and volumes diverge in November",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261208"
+  },
+  "20261208-8": {
+    "title": "IATA unveils its 2027 events calendar",
+    "source": "IATA",
+    "domain": "iata.org",
+    "date": "20261208"
+  },
+  "20261208-9": {
+    "title": "Air France-KLM opens a new era and becomes Aravel Group",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261208"
+  },
+  "20261208-10": {
+    "title": "Cathay Cargo launches first freighter service to Wuhan",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261208"
+  },
+  "20261208-11": {
+    "title": "Menzies completes global rollout of MACH cargo platform with Uganda launch",
+    "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
+    "domain": "groundhandlinginternational.com",
+    "date": "20261208"
   }
 }
