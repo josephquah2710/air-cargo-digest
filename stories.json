@@ -1419,5 +1419,71 @@
     "source": "IATA",
     "domain": "iata.org",
     "date": "20261209"
+  },
+  "20261210-1": {
+    "title": "US-Iran war: Airspace closures added 73.3 million extra kilometres to flights in 2026",
+    "source": "\"airspace closure\"",
+    "domain": "khaleejtimes.com",
+    "date": "20261210"
+  },
+  "20261210-2": {
+    "title": "Air cargo industry moves to ONE Record digital standard to track e-commerce flows",
+    "source": "IATA cargo",
+    "domain": "report.az",
+    "date": "20261210"
+  },
+  "20261210-3": {
+    "title": "EL AL Israel Airlines and Freightos expand partnership to unlock direct digital payments",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261210"
+  },
+  "20261210-4": {
+    "title": "Menzies reaches cargo digitalisation milestone with MACH roll-out",
+    "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
+    "domain": "aviationbusinessnews.com",
+    "date": "20261210"
+  },
+  "20261210-5": {
+    "title": "IATA expects global air cargo growth to slow in 2027",
+    "source": "IATA cargo",
+    "domain": "uzdaily.uz",
+    "date": "20261210"
+  },
+  "20261210-6": {
+    "title": "Airline profits to fall to $13.9 billion in 2027 as costs outpace revenue",
+    "source": "IATA cargo",
+    "domain": "traveltomorrow.com",
+    "date": "20261210"
+  },
+  "20261210-7": {
+    "title": "Air cargo market needs to adapt as special cargo tonnages grow",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261210"
+  },
+  "20261210-8": {
+    "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261210"
+  },
+  "20261210-9": {
+    "title": "Airfreight rates climb despite slowing volumes",
+    "source": "IATA cargo",
+    "domain": "metro.global",
+    "date": "20261210"
+  },
+  "20261210-10": {
+    "title": "Airlines rethink freighter investments amid rising costs and limited aircraft supply",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261210"
+  },
+  "20261210-11": {
+    "title": "Menzies reaches cargo digitalisation milestone with MACH roll-out",
+    "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
+    "domain": "aviationbusinessnews.com",
+    "date": "20261210"
   }
 }
