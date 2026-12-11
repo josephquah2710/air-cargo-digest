@@ -1485,5 +1485,65 @@
     "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
     "domain": "aviationbusinessnews.com",
     "date": "20261210"
+  },
+  "20261211-1": {
+    "title": "IBS Software charts a global course in aviation technology",
+    "source": "\"IBS Software\"",
+    "domain": "fortuneindia.com",
+    "date": "20261211"
+  },
+  "20261211-2": {
+    "title": "IATA study highlights operational impact of Middle East airspace disruptions",
+    "source": "IATA cargo",
+    "domain": "aviationpros.com",
+    "date": "20261211"
+  },
+  "20261211-3": {
+    "title": "Teleport's Malaysia e-commerce hub deploys 24/7 EHS visibility",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261211"
+  },
+  "20261211-4": {
+    "title": "Iran to restrict Tehran FIR flights for three hours on December 13",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261211"
+  },
+  "20261211-5": {
+    "title": "Prepare for air cargo volatility, as black swans become grey swans",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261211"
+  },
+  "20261211-6": {
+    "title": "IATA forecasts continued passenger and cargo growth amid financial pressures in 2027",
+    "source": "PROS airline revenue",
+    "domain": "aviationpros.com",
+    "date": "20261211"
+  },
+  "20261211-7": {
+    "title": "IATA responds to DAWB responsibility row with forwarder associations",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261211"
+  },
+  "20261211-8": {
+    "title": "AI air cargo sets October record, volumes up 62% year on year",
+    "source": "IATA cargo",
+    "domain": "indexbox.io",
+    "date": "20261211"
+  },
+  "20261211-9": {
+    "title": "Air cargo gains price competitiveness despite rising yields",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261211"
+  },
+  "20261211-10": {
+    "title": "No crystal ball: Air cargo's 2026 and the road to 2027",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261211"
   }
 }
