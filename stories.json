@@ -1,29 +1,4 @@
 {
-  "20261116-1": {
-    "title": "SIA October passenger traffic up 3.5%; 'healthy' semiconductor cargo demand",
-    "source": "\"Singapore Airlines\" cargo",
-    "date": "20261116"
-  },
-  "20261116-2": {
-    "title": "Singapore Airlines posts record half-year revenue as fuel costs bite",
-    "source": "\"Singapore Airlines\" cargo",
-    "date": "20261116"
-  },
-  "20261116-3": {
-    "title": "Why Iran's attacks on Bahrain matter for Gulf aviation",
-    "source": "airspace closure cargo flights",
-    "date": "20261116"
-  },
-  "20261116-4": {
-    "title": "Dubai and Middle East flight disruption as Europe extends Gulf airspace warning",
-    "source": "airspace closure cargo flights",
-    "date": "20261116"
-  },
-  "20261116-5": {
-    "title": "Copper wire upgrade sparked US ground stop",
-    "source": "Air Cargo Week",
-    "date": "20261116"
-  },
   "20261116-6": {
     "title": "Air India resumes nonstop Delhi/Mumbai-New York flights as Iraq airspace reopens",
     "source": "airspace closure cargo flights",
@@ -1725,5 +1700,65 @@
     "source": "IATA cargo",
     "domain": "tradearabia.com",
     "date": "20261214"
+  },
+  "20261215-1": {
+    "title": "Kuwait closes airspace as Iran announces new wave of attacks on Gulf States",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261215"
+  },
+  "20261215-2": {
+    "title": "How is Cathay Cargo driving wider IATA ONE Record adoption?",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261215"
+  },
+  "20261215-3": {
+    "title": "Smart data platform unveiled by Cargo iQ",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261215"
+  },
+  "20261215-4": {
+    "title": "Middle East airspace restrictions forced airlines to fly extra 73.3 million kilometres in 2026",
+    "source": "\"airspace closure\"",
+    "domain": "arabianbusiness.com",
+    "date": "20261215"
+  },
+  "20261215-5": {
+    "title": "Indian airlines lose $2 billion as Pakistan airspace closure drags on",
+    "source": "\"airspace closure\"",
+    "domain": "techjuice.pk",
+    "date": "20261215"
+  },
+  "20261215-6": {
+    "title": "Global air cargo demand softens, but rates hold firm",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261215"
+  },
+  "20261215-7": {
+    "title": "Global air cargo capacity to outpace demand in 2027",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261215"
+  },
+  "20261215-8": {
+    "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261215"
+  },
+  "20261215-9": {
+    "title": "FedEx and Vietnam Airlines sign partnership as trade grows",
+    "source": "Singapore Airlines Cargo",
+    "domain": "aircargonews.net",
+    "date": "20261215"
+  },
+  "20261215-10": {
+    "title": "My Freighter commits to five Boeing 777-8F freighters",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261215"
   }
 }
