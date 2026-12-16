@@ -1,54 +1,4 @@
 {
-  "20261116-6": {
-    "title": "Air India resumes nonstop Delhi/Mumbai-New York flights as Iraq airspace reopens",
-    "source": "airspace closure cargo flights",
-    "date": "20261116"
-  },
-  "20261116-7": {
-    "title": "News in Brief week 45: customs enforcement and airfreight squeeze",
-    "source": "The Loadstar",
-    "date": "20261116"
-  },
-  "20261116-8": {
-    "title": "FreightSpark launches ONE all-in-one cargo management system",
-    "source": "Payload Asia",
-    "date": "20261116"
-  },
-  "20261116-9": {
-    "title": "UPS 767F and Copa 737 collide on taxiway at Miami",
-    "source": "STAT Times",
-    "date": "20261116"
-  },
-  "20261116-10": {
-    "title": "DHL Global Forwarding adds India via new Asia-Europe freighter flight",
-    "source": "Air Cargo News",
-    "date": "20261116"
-  },
-  "20261117-1": {
-    "title": "US aviation shutdown triggers thousands of cancellations, disrupting air cargo networks",
-    "source": "IATA cargo",
-    "date": "20261117"
-  },
-  "20261117-2": {
-    "title": "UAE flights status: Saudi cancellations continue as Gulf tensions rise",
-    "source": "Singapore Airlines Cargo",
-    "date": "20261117"
-  },
-  "20261117-3": {
-    "title": "Avianca Cargo and GOLLOG expand IBS Software agreement in digital drive",
-    "source": "Air Cargo Week",
-    "date": "20261117"
-  },
-  "20261117-4": {
-    "title": "SIA logs 3.5% rise in October passenger traffic; sees 'healthy' demand for semiconductor shipments",
-    "source": "Singapore Airlines Cargo",
-    "date": "20261117"
-  },
-  "20261117-5": {
-    "title": "Visa and Airport Authority Hong Kong launch integrated air cargo data and card payment solution",
-    "source": "Payload Asia",
-    "date": "20261117"
-  },
   "20261117-6": {
     "title": "Air cargo demand up 3.8% in October, IATA says",
     "source": "IATA cargo",
@@ -1760,5 +1710,65 @@
     "source": "STAT Times",
     "domain": "stattimes.com",
     "date": "20261215"
+  },
+  "20261216-1": {
+    "title": "SIA Group passenger traffic rises 0.5% in November but cargo loads decline",
+    "source": "Singapore Airlines Cargo",
+    "domain": "straitstimes.com",
+    "date": "20261216"
+  },
+  "20261216-2": {
+    "title": "Pakistan Extends Airspace Ban on Indian Aircraft Through 2027",
+    "source": "\"airspace closure\"",
+    "domain": "timesofislamabad.com",
+    "date": "20261216"
+  },
+  "20261216-3": {
+    "title": "Cargo iQ launches new Smart Data Platform to benchmark air cargo performance",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261216"
+  },
+  "20261216-4": {
+    "title": "UPS continues to roll out RFID tech for parcel tracking",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261216"
+  },
+  "20261216-5": {
+    "title": "Global air cargo growth to slow to 3.1% in 2027: IATA",
+    "source": "IATA cargo",
+    "domain": "fibre2fashion.com",
+    "date": "20261216"
+  },
+  "20261216-6": {
+    "title": "AI-driven demand to sustain airfreight growth as fuel costs keep rates elevated in 2027",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261216"
+  },
+  "20261216-7": {
+    "title": "Rates still on the rise despite declining jet fuel prices",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261216"
+  },
+  "20261216-8": {
+    "title": "Qatar Airways Becomes First Airline to Achieve IATA's ISP – Sustainability Performance Certification",
+    "source": "IATA",
+    "domain": "iata.org",
+    "date": "20261216"
+  },
+  "20261216-9": {
+    "title": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB",
+    "source": "IATA cargo",
+    "domain": "abcnews.com",
+    "date": "20261216"
+  },
+  "20261216-10": {
+    "title": "My Freighter commits to 5 Boeing 777-8Fs to expand long-haul cargo capacity",
+    "source": "Singapore Airlines Cargo",
+    "domain": "breakbulk.news",
+    "date": "20261216"
   }
 }
