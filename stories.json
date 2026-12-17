@@ -1,54 +1,4 @@
 {
-  "20261117-6": {
-    "title": "Air cargo demand up 3.8% in October, IATA says",
-    "source": "IATA cargo",
-    "date": "20261117"
-  },
-  "20261117-7": {
-    "title": "Prices keep rising while traffic slows ahead of peak season",
-    "source": "Air Cargo Week",
-    "date": "20261117"
-  },
-  "20261117-8": {
-    "title": "Forwarder associations urge IATA to revise Direct Air Waybill framework over liability concerns",
-    "source": "Air Cargo News",
-    "date": "20261117"
-  },
-  "20261117-9": {
-    "title": "Kuehne+Nagel Air Logistics Market Update Q3 2026",
-    "source": "IATA cargo",
-    "date": "20261117"
-  },
-  "20261117-10": {
-    "title": "FedEx opens Guangzhou Baiyun International Cargo Terminal and adds China-US capacity",
-    "source": "Payload Asia",
-    "date": "20261117"
-  },
-  "20261117-11": {
-    "title": "Avianca Cargo and GOLLOG expand IBS Software agreement in digital drive",
-    "source": "Air Cargo Week",
-    "date": "20261117"
-  },
-  "20261118-1": {
-    "title": "Moldova shuts down entire airspace after attack drone flies across its capital",
-    "source": "\"airspace closure\"",
-    "date": "20261118"
-  },
-  "20261118-2": {
-    "title": "Avianca Cargo and GOLLOG expand IBS Software agreement in digital drive",
-    "source": "iCargo",
-    "date": "20261118"
-  },
-  "20261118-3": {
-    "title": "Global air cargo traffic falls 2% as rates continue to increase",
-    "source": "STAT Times",
-    "date": "20261118"
-  },
-  "20261118-4": {
-    "title": "Korean Air maximises Americas capacity as AI cargo adds to peak pressure",
-    "source": "The Loadstar",
-    "date": "20261118"
-  },
   "20261118-5": {
     "title": "VIEWPOINT: How AI and regulations are reshaping airline pricing",
     "source": "\"revenue management system\" airline cargo",
@@ -1770,5 +1720,65 @@
     "source": "Singapore Airlines Cargo",
     "domain": "breakbulk.news",
     "date": "20261216"
+  },
+  "20261217-1": {
+    "title": "Pakistan Extends Airspace Ban on Indian Aircraft Through 2027",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261217"
+  },
+  "20261217-2": {
+    "title": "How Geopolitics Spurred Air India's Rerouting Strategy",
+    "source": "\"airspace closure\"",
+    "domain": "thediplomat.com",
+    "date": "20261217"
+  },
+  "20261217-3": {
+    "title": "SIA November passenger traffic up 0.5% as capacity grows nearly 3%",
+    "source": "Singapore Airlines Cargo",
+    "domain": "sbr.com.sg",
+    "date": "20261217"
+  },
+  "20261217-4": {
+    "title": "IATA expects AI-driven air cargo growth to moderate in 2027",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261217"
+  },
+  "20261217-5": {
+    "title": "Air cargo rates rise as demand growth slows ahead of uncertain 2027",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261217"
+  },
+  "20261217-6": {
+    "title": "Return to ocean services, post Suez, a threat to air cargo",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261217"
+  },
+  "20261217-7": {
+    "title": "US cargo giants eye Vietnam's booming AI exports as local airlines play catch-up",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261217"
+  },
+  "20261217-8": {
+    "title": "Small parcel tax the death warrant for French cargo airport",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261217"
+  },
+  "20261217-9": {
+    "title": "India: The epicentre of growth",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261217"
+  },
+  "20261217-10": {
+    "title": "Korean Air absorbs Asiana as AirZeta takes on flag carrier",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261217"
   }
 }
