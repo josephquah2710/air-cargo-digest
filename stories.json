@@ -1,54 +1,4 @@
 {
-  "20261118-5": {
-    "title": "VIEWPOINT: How AI and regulations are reshaping airline pricing",
-    "source": "\"revenue management system\" airline cargo",
-    "date": "20261118"
-  },
-  "20261118-6": {
-    "title": "SmartKargo's AI Apps Put the Industry's AI Case to the Test",
-    "source": "\"cargo management system\"",
-    "date": "20261118"
-  },
-  "20261118-7": {
-    "title": "Visa and Airport Authority Hong Kong launch integrated air cargo data and card payment solution",
-    "source": "Payload Asia",
-    "date": "20261118"
-  },
-  "20261118-8": {
-    "title": "CargoAi launches CargoQUALITY intelligence platform for air cargo",
-    "source": "Air Cargo Week",
-    "date": "20261118"
-  },
-  "20261118-9": {
-    "title": "US air cargo recovering from outage; new US-CN tensions ahead of talks",
-    "source": "IATA cargo",
-    "date": "20261118"
-  },
-  "20261118-10": {
-    "title": "US Fish and Wildlife Service becomes first government agency to use IATA's LAR Verify",
-    "source": "IATA",
-    "date": "20261118"
-  },
-  "20261118-11": {
-    "title": "Avianca Cargo and GOLLOG expand IBS Software agreement in digital drive",
-    "source": "iCargo",
-    "date": "20261118"
-  },
-  "20261119-1": {
-    "title": "EASA extends six Gulf airspace warnings to 31 January 2027",
-    "source": "Singapore Airlines Cargo",
-    "date": "20261119"
-  },
-  "20261119-2": {
-    "title": "Gulf attacks escalate as Etihad and flydubai extend Saudi cancellations",
-    "source": "Singapore Airlines Cargo",
-    "date": "20261119"
-  },
-  "20261119-3": {
-    "title": "Avianca Cargo and GOLLOG expand iCargo use",
-    "source": "STAT Times",
-    "date": "20261119"
-  },
   "20261119-4": {
     "title": "US Fish and Wildlife Service is first government agency to use IATA's LAR Verify",
     "source": "Payload Asia",
@@ -1780,5 +1730,65 @@
     "source": "STAT Times",
     "domain": "stattimes.com",
     "date": "20261217"
+  },
+  "20261218-1": {
+    "title": "Flying the Slim Corridor: The cost of rerouting cargo around closed airspace",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261218"
+  },
+  "20261218-2": {
+    "title": "Airfreight technology becomes a strategic lever",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261218"
+  },
+  "20261218-3": {
+    "title": "Dubai and Middle East flight disruption: Saudi Arabia faces more attacks, DXB issues passenger advice",
+    "source": "Singapore Airlines Cargo",
+    "domain": "cntravellerme.com",
+    "date": "20261218"
+  },
+  "20261218-4": {
+    "title": "Pakistan extends airspace ban on Indian aircraft until 24 January",
+    "source": "\"airspace closure\"",
+    "domain": "dawn.com",
+    "date": "20261218"
+  },
+  "20261218-5": {
+    "title": "Airlines face mounting cost pressures in 2027, IATA forecasts",
+    "source": "PROS airline revenue",
+    "domain": "aviationpros.com",
+    "date": "20261218"
+  },
+  "20261218-6": {
+    "title": "Global air cargo demand rises 4.4% as fuel costs push up freight rates",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261218"
+  },
+  "20261218-7": {
+    "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261218"
+  },
+  "20261218-8": {
+    "title": "Airfreight growth faces a tougher economic environment",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261218"
+  },
+  "20261218-9": {
+    "title": "UPS orders 20 Boeing 777 and 777-8 freighters",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261218"
+  },
+  "20261218-10": {
+    "title": "Emirates SkyCargo grows freighter network by 60% in 2026",
+    "source": "IATA cargo",
+    "domain": "aircargonews.net",
+    "date": "20261218"
   }
 }
