@@ -1,56 +1,4 @@
 {
-  "20261119-4": {
-    "title": "US Fish and Wildlife Service is first government agency to use IATA's LAR Verify",
-    "source": "Payload Asia",
-    "date": "20261119"
-  },
-  "20261119-5": {
-    "title": "CargoAi launches CargoQUALITY operational intelligence platform",
-    "source": "Payload Asia",
-    "date": "20261119"
-  },
-  "20261119-6": {
-    "title": "Kuehne + Nagel's AI agents handle over two-thirds of carrier calls in Air Logistics",
-    "source": "The Loadstar",
-    "date": "20261119"
-  },
-  "20261119-7": {
-    "title": "Transatlantic airfreight rates hit highest level since December 2022",
-    "source": "The Loadstar",
-    "date": "20261119"
-  },
-  "20261119-8": {
-    "title": "Global air cargo demand up 7.7% as freight rates climb",
-    "source": "IATA cargo",
-    "date": "20261119"
-  },
-  "20261119-9": {
-    "title": "Ocean congestion and tariff clarity could lift Q4 air cargo demand",
-    "source": "IATA cargo",
-    "date": "20261119"
-  },
-  "20261119-10": {
-    "title": "MASkargo, IAG Cargo and Qatar Airways Cargo joint business passes 300 destinations",
-    "source": "Payload Asia",
-    "date": "20261119"
-  },
-  "20261119-11": {
-    "title": "Avianca Cargo and GOLLOG expand iCargo use",
-    "source": "STAT Times",
-    "date": "20261119"
-  },
-  "20261120-1": {
-    "title": "C-suite airline leaders put disruption costs at $5-10 million a year, new IBS Software research finds",
-    "source": "\"IBS Software\"",
-    "domain": "prnewswire.com",
-    "date": "20261120"
-  },
-  "20261120-2": {
-    "title": "Hong Kong International Airport and Air New Zealand are first to achieve IATA One ID certification",
-    "source": "Payload Asia",
-    "domain": "payloadasia.com",
-    "date": "20261120"
-  },
   "20261120-3": {
     "title": "Cathay Cargo joins Hong Kong Port Community System to enhance multimodal operations",
     "source": "Air Cargo News",
@@ -1790,5 +1738,65 @@
     "source": "IATA cargo",
     "domain": "aircargonews.net",
     "date": "20261218"
+  },
+  "20261219-1": {
+    "title": "Qatar Airways operates limited flights to and from Doha",
+    "source": "\"airspace closure\"",
+    "domain": "safariindia.com",
+    "date": "20261219"
+  },
+  "20261219-2": {
+    "title": "Pakistan extends airspace ban on Indian aircraft until January 24, 2027",
+    "source": "\"airspace closure\"",
+    "domain": "profit.pakistantoday.com.pk",
+    "date": "20261219"
+  },
+  "20261219-3": {
+    "title": "Freight expectations for 2027 rise as demand grows on ocean, land, air",
+    "source": "IATA cargo",
+    "domain": "joc.com",
+    "date": "20261219"
+  },
+  "20261219-4": {
+    "title": "Air cargo set to benefit from EU-India trade deal",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261219"
+  },
+  "20261219-5": {
+    "title": "IATA: Urgent action needed to address Schengen border control delays",
+    "source": "IATA",
+    "domain": "iata.org",
+    "date": "20261219"
+  },
+  "20261219-6": {
+    "title": "CBP delays ACAS enforcement to May 2027",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261219"
+  },
+  "20261219-7": {
+    "title": "Semiconductor and automotive demand supports marginal November growth for Cathay Cargo",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261219"
+  },
+  "20261219-8": {
+    "title": "Sats to operate cargo terminal at Macau from June 2027",
+    "source": "Singapore Airlines Cargo",
+    "domain": "businesstimes.com.sg",
+    "date": "20261219"
+  },
+  "20261219-9": {
+    "title": "Air India's widebody bet: a cargo bonanza in the making?",
+    "source": "IATA cargo",
+    "domain": "magzter.com",
+    "date": "20261219"
+  },
+  "20261219-10": {
+    "title": "IAG Cargo doubles Australian capacity with new daily Melbourne service",
+    "source": "Singapore Airlines Cargo",
+    "domain": "aviationbusinessnews.com",
+    "date": "20261219"
   }
 }
