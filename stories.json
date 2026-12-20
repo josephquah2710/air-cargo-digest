@@ -1,64 +1,4 @@
 {
-  "20261120-3": {
-    "title": "Cathay Cargo joins Hong Kong Port Community System to enhance multimodal operations",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261120"
-  },
-  "20261120-4": {
-    "title": "Pakistan extends airspace closure for Indian aircraft by another month",
-    "source": "\"airspace closure\"",
-    "domain": "geo.tv",
-    "date": "20261120"
-  },
-  "20261120-5": {
-    "title": "Dammam hub kept Gulf Air flying during airspace closure",
-    "source": "\"airspace closure\"",
-    "domain": "meed.com",
-    "date": "20261120"
-  },
-  "20261120-6": {
-    "title": "Air cargo rates hit four-year high despite lower fuel costs",
-    "source": "IATA cargo",
-    "domain": "bloomberg.com",
-    "date": "20261120"
-  },
-  "20261120-7": {
-    "title": "Asia Pacific airlines adapt to evolving industry priorities",
-    "source": "Payload Asia",
-    "domain": "payloadasia.com",
-    "date": "20261120"
-  },
-  "20261120-8": {
-    "title": "New IATA battery shipping regulations to take effect in 2027",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261120"
-  },
-  "20261120-9": {
-    "title": "Forwarders warn of Bangkok air cargo delays as congestion continues",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261120"
-  },
-  "20261120-10": {
-    "title": "Cathay Cargo volumes rise 8% in October on strong Asian export demand",
-    "source": "Payload Asia",
-    "domain": "payloadasia.com",
-    "date": "20261120"
-  },
-  "20261121-1": {
-    "title": "SIA enjoys passenger and semiconductor cargo growth, but fuel costs add uncertainty",
-    "source": "Singapore Airlines Cargo",
-    "domain": "theedgesingapore.com",
-    "date": "20261121"
-  },
-  "20261121-2": {
-    "title": "IATA Advances AI Use in Air Cargo Operations",
-    "source": "IATA cargo",
-    "domain": "safariindia.com",
-    "date": "20261121"
-  },
   "20261121-3": {
     "title": "Cathay Cargo to bring air freight tracking to Hong Kong's Port Community System",
     "source": "IATA cargo",
@@ -1798,5 +1738,65 @@
     "source": "Singapore Airlines Cargo",
     "domain": "aviationbusinessnews.com",
     "date": "20261219"
+  },
+  "20261220-1": {
+    "title": "The Airline's Biggest Operational Challenge: Connecting Aircraft, Crew and Flight Data",
+    "source": "\"IBS Software\"",
+    "domain": "aviationjeta.com",
+    "date": "20261220"
+  },
+  "20261220-2": {
+    "title": "Air cargo rates 27% above last year as African volumes fall 7%",
+    "source": "IATA cargo",
+    "domain": "newsghana.com.gh",
+    "date": "20261220"
+  },
+  "20261220-3": {
+    "title": "Air cargo's resilience and fragility: TIACA Chair Roos Bakker's 2026 reflection",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20261220"
+  },
+  "20261220-4": {
+    "title": "UPS order puts B777-8F neck and neck with Airbus A350F",
+    "source": "IATA cargo",
+    "domain": "stattimes.com",
+    "date": "20261220"
+  },
+  "20261220-5": {
+    "title": "EgyptAir Cargo expands fleet, boosts daily capacity by 60%",
+    "source": "IATA cargo",
+    "domain": "egyptian-gazette.com",
+    "date": "20261220"
+  },
+  "20261220-6": {
+    "title": "EgyptAir launches 1st regular air cargo route to China",
+    "source": "IATA cargo",
+    "domain": "egyptian-gazette.com",
+    "date": "20261220"
+  },
+  "20261220-7": {
+    "title": "Air cargo takes on bigger role as PH exports grow",
+    "source": "IATA cargo",
+    "domain": "manilatimes.net",
+    "date": "20261220"
+  },
+  "20261220-8": {
+    "title": "Who Still Flies the Boeing 747 in 2026?",
+    "source": "IATA cargo",
+    "domain": "theaviationhub.co.uk",
+    "date": "20261220"
+  },
+  "20261220-9": {
+    "title": "Bangalore Airport: BIAL to widen northwest road for better cargo and rail access",
+    "source": "IATA cargo",
+    "domain": "aviationjeta.com",
+    "date": "20261220"
+  },
+  "20261220-10": {
+    "title": "Messe Muenchen India acquires India International Cargo Show",
+    "source": "IATA cargo",
+    "domain": "livechennai.com",
+    "date": "20261220"
   }
 }
