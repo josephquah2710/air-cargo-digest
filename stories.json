@@ -1,64 +1,4 @@
 {
-  "20261121-3": {
-    "title": "Cathay Cargo to bring air freight tracking to Hong Kong's Port Community System",
-    "source": "IATA cargo",
-    "domain": "caasint.com",
-    "date": "20261121"
-  },
-  "20261121-4": {
-    "title": "Dubai and Middle East flight disruption: airlines extend route suspensions as Saudi Arabia faces fresh attacks",
-    "source": "Singapore Airlines Cargo",
-    "domain": "cntravellerme.com",
-    "date": "20261121"
-  },
-  "20261121-5": {
-    "title": "What Pakistan's airspace ban is costing Indian airlines",
-    "source": "\"airspace closure\"",
-    "domain": "geo.tv",
-    "date": "20261121"
-  },
-  "20261121-6": {
-    "title": "Expected airfreight capacity boost 'flatters the picture' – not new space",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261121"
-  },
-  "20261121-7": {
-    "title": "Tight capacity roils outsized air freight market amid strong demand",
-    "source": "IATA cargo",
-    "domain": "joc.com",
-    "date": "20261121"
-  },
-  "20261121-8": {
-    "title": "Governments Back Global Agenda for More Competitive and Sustainable Air Transport Industry",
-    "source": "IATA",
-    "domain": "iata.org",
-    "date": "20261121"
-  },
-  "20261121-9": {
-    "title": "Supply Chain Stocks Sink Amid Wall Street Sell-Off, Though Air Freight Shows Resilience",
-    "source": "IATA cargo",
-    "domain": "wwd.com",
-    "date": "20261121"
-  },
-  "20261121-10": {
-    "title": "EXCLUSIVE: Korean Air eyes 20% more belly cargo capacity from Asiana merger",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261121"
-  },
-  "20261122-1": {
-    "title": "Cathay Cargo signs MoU with Hong Kong for Port Community System",
-    "source": "IATA cargo",
-    "domain": "asianaviation.com",
-    "date": "20261122"
-  },
-  "20261122-2": {
-    "title": "Asian carriers push Middle East returns into 2027",
-    "source": "Singapore Airlines Cargo",
-    "domain": "travelweekly-asia.com",
-    "date": "20261122"
-  },
   "20261122-3": {
     "title": "UAE flights status update: Saudi cancellations extend as regional tensions rise",
     "source": "Singapore Airlines Cargo",
@@ -1798,5 +1738,65 @@
     "source": "IATA cargo",
     "domain": "livechennai.com",
     "date": "20261220"
+  },
+  "20261221-1": {
+    "title": "Jamaica warns of temporary northbound flight restrictions on Sunday",
+    "source": "\"airport closure\"",
+    "domain": "antigua.news",
+    "date": "20261221"
+  },
+  "20261221-2": {
+    "title": "Changing demand and recovering capacity will reshape the airfreight market in 2027",
+    "source": "IATA cargo",
+    "domain": "metro.global",
+    "date": "20261221"
+  },
+  "20261221-3": {
+    "title": "Cerberus' P7B deal positions SBIA as commercial air cargo, logistics hub",
+    "source": "IATA cargo",
+    "domain": "tribune.net.ph",
+    "date": "20261221"
+  },
+  "20261221-4": {
+    "title": "Emirates SkyCargo serves 68 destinations, up more than 60% by 2026, with new Paris route",
+    "source": "IATA cargo",
+    "domain": "air-journal.fr",
+    "date": "20261221"
+  },
+  "20261221-5": {
+    "title": "China and Taiwan reach rare air traffic agreement ahead of new airport opening",
+    "source": "IATA cargo",
+    "domain": "airdatanews.com",
+    "date": "20261221"
+  },
+  "20261221-6": {
+    "title": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
+    "source": "IATA cargo",
+    "domain": "thehindu.com",
+    "date": "20261221"
+  },
+  "20261221-7": {
+    "title": "East Midlands air cargo – making the Christmas magic happen",
+    "source": "IATA cargo",
+    "domain": "derbyshiretimes.co.uk",
+    "date": "20261221"
+  },
+  "20261221-8": {
+    "title": "Qatar strengthens position as global logistics hub with investment incentives, advanced infrastructure",
+    "source": "IATA cargo",
+    "domain": "thepeninsulaqatar.com",
+    "date": "20261221"
+  },
+  "20261221-9": {
+    "title": "Skyways Air Services Q1FY27 Results: Revenue up 90% to ₹1,216 crore",
+    "source": "IATA cargo",
+    "domain": "scanx.trade",
+    "date": "20261221"
+  },
+  "20261221-10": {
+    "title": "Muscat Airport Free Zone attracts OMR7mn in new logistics investments",
+    "source": "IATA cargo",
+    "domain": "timesofoman.com",
+    "date": "20261221"
   }
 }
