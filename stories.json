@@ -1,64 +1,4 @@
 {
-  "20261122-3": {
-    "title": "UAE flights status update: Saudi cancellations extend as regional tensions rise",
-    "source": "Singapore Airlines Cargo",
-    "domain": "gulfnews.com",
-    "date": "20261122"
-  },
-  "20261122-4": {
-    "title": "GWC establishes two land bridges to maintain GCC cargo flows",
-    "source": "IATA cargo",
-    "domain": "logisticsmiddleeast.com",
-    "date": "20261122"
-  },
-  "20261122-5": {
-    "title": "Etihad CEO warns of higher fares as fuel hedging cover fades",
-    "source": "IATA cargo",
-    "domain": "menafn.com",
-    "date": "20261122"
-  },
-  "20261122-6": {
-    "title": "Governments back global agenda for more competitive and sustainable air transport industry",
-    "source": "IATA cargo",
-    "domain": "breakingtravelnews.com",
-    "date": "20261122"
-  },
-  "20261122-7": {
-    "title": "Global Cargo Joint Business now spans over 300 destinations",
-    "source": "IATA cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261122"
-  },
-  "20261122-8": {
-    "title": "FedEx expands Asia–U.S. flights ahead of peak season",
-    "source": "IATA cargo",
-    "domain": "pampanganewsnow.com",
-    "date": "20261122"
-  },
-  "20261122-9": {
-    "title": "Air India extends Jeddah suspension till 24 November",
-    "source": "IATA cargo",
-    "domain": "logisticsinsider.in",
-    "date": "20261122"
-  },
-  "20261122-10": {
-    "title": "SpiceJet gets DGCA show-cause notice over operational lapses",
-    "source": "IATA cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261122"
-  },
-  "20261123-1": {
-    "title": "The Loadstar News in Brief Podcast, Week 46: Routes, rates and One Record readiness",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261123"
-  },
-  "20261123-2": {
-    "title": "\"Day F. Freighter Day.\" (Key Aero)",
-    "source": "Singapore Airlines Cargo",
-    "domain": "key.aero",
-    "date": "20261123"
-  },
   "20261123-3": {
     "title": "Singapore Airlines flies a record 21.8 million passengers",
     "source": "Singapore Airlines Cargo",
@@ -1798,5 +1738,65 @@
     "source": "IATA cargo",
     "domain": "timesofoman.com",
     "date": "20261221"
+  },
+  "20261222-1": {
+    "title": "Qatar Airways Operates Limited Flights to and from Doha",
+    "source": "\"airspace closure\"",
+    "domain": "safariindia.com",
+    "date": "20261222"
+  },
+  "20261222-2": {
+    "title": "Dubai and Middle East flight disruption: Saudi Arabia continues to face aerial attacks and DXB issues advice to passengers",
+    "source": "Singapore Airlines Cargo",
+    "domain": "cntravellerme.com",
+    "date": "20261222"
+  },
+  "20261222-3": {
+    "title": "Levant Strikes and Hormuz Attacks Keep Airspace Risk Elevated as El Niño Peaks and Reshapes Winter Weather",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261222"
+  },
+  "20261222-4": {
+    "title": "CargoTech explores AI's growing role in air cargo",
+    "source": "IATA cargo",
+    "domain": "freightweek.org",
+    "date": "20261222"
+  },
+  "20261222-5": {
+    "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+    "source": "IATA cargo",
+    "domain": "freightwaves.com",
+    "date": "20261222"
+  },
+  "20261222-6": {
+    "title": "Air cargo: impact of conflicts and trade policy to continue in 2027",
+    "source": "IATA cargo",
+    "domain": "businessday.co.za",
+    "date": "20261222"
+  },
+  "20261222-7": {
+    "title": "Weekly Air Cargo Trends – December 7 to 13, 2026",
+    "source": "IATA cargo",
+    "domain": "ajot.com",
+    "date": "20261222"
+  },
+  "20261222-8": {
+    "title": "PACTL strengthens Security Management with IATA SeMS certification",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261222"
+  },
+  "20261222-9": {
+    "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+    "source": "IATA cargo",
+    "domain": "supplychaindive.com",
+    "date": "20261222"
+  },
+  "20261222-10": {
+    "title": "Singapore's SATS wins 10-year Macau airport cargo deal covering services at Hengqin terminal",
+    "source": "Singapore Airlines Cargo",
+    "domain": "macaubusiness.com",
+    "date": "20261222"
   }
 }
