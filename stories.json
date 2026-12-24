@@ -1,64 +1,4 @@
 {
-  "20261123-3": {
-    "title": "Singapore Airlines flies a record 21.8 million passengers",
-    "source": "Singapore Airlines Cargo",
-    "domain": "deeparrival.com",
-    "date": "20261123"
-  },
-  "20261123-4": {
-    "title": "Cathay Group carries record 3.6 million passengers in August",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261123"
-  },
-  "20261123-5": {
-    "title": "87 airlines request slots at six Thai airports for summer 2027",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261123"
-  },
-  "20261123-6": {
-    "title": "Air New Zealand is betting on Christchurch. But will the regions benefit as well?",
-    "source": "Singapore Airlines Cargo",
-    "domain": "theconversation.com",
-    "date": "20261123"
-  },
-  "20261123-7": {
-    "title": "Colombo Airport to get LKR 15 billion terminal upgrade",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261123"
-  },
-  "20261123-8": {
-    "title": "Sohail Majid joins NOVOAIR as Director of Sales and Marketing",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261123"
-  },
-  "20261124-1": {
-    "title": "Air traffic strike disrupts Liège and Brussels cargo ahead of Black Friday",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261124"
-  },
-  "20261124-2": {
-    "title": "Dubai and Middle East flight disruption: cancellations and route suspensions continue as Gulf states report more attacks",
-    "source": "Singapore Airlines Cargo",
-    "domain": "cntravellerme.com",
-    "date": "20261124"
-  },
-  "20261124-3": {
-    "title": "Cathay Cargo pioneers air cargo connection to Hong Kong's Port Community System",
-    "source": "Payload Asia",
-    "domain": "payloadasia.com",
-    "date": "20261124"
-  },
-  "20261124-4": {
-    "title": "Why AI Is Paramount to Optimizing Air Cargo",
-    "source": "IATA cargo",
-    "domain": "freightwaves.com",
-    "date": "20261124"
-  },
   "20261124-5": {
     "title": "Singapore Airlines launches daily A350 Western Sydney flights",
     "source": "Singapore Airlines Cargo",
@@ -1798,5 +1738,65 @@
     "source": "Singapore Airlines Cargo",
     "domain": "macaubusiness.com",
     "date": "20261222"
+  },
+  "20261224-1": {
+    "title": "Year-End Risk Review: Gulf conflict widens to Iraq and Kuwait, Beirut airport road blocked",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261224"
+  },
+  "20261224-2": {
+    "title": "Middle East airport status: Dubai and Doha near normal, Riyadh hit hardest as airlines cut holiday flights",
+    "source": "Singapore Airlines Cargo",
+    "domain": "ibtimes.com.au",
+    "date": "20261224"
+  },
+  "20261224-3": {
+    "title": "Qatar Airways operates limited flights to and from Doha",
+    "source": "\"airspace closure\"",
+    "domain": "safariindia.com",
+    "date": "20261224"
+  },
+  "20261224-4": {
+    "title": "US issues fresh Middle East security alert, warns of possible attacks and flight cancellations",
+    "source": "\"airport closure\"",
+    "domain": "islamabadpost.com.pk",
+    "date": "20261224"
+  },
+  "20261224-5": {
+    "title": "Europe's e-commerce drop leaves airfreight capacity searching for new markets",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261224"
+  },
+  "20261224-6": {
+    "title": "Tightening margins and identifying tailwinds",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261224"
+  },
+  "20261224-7": {
+    "title": "New TIDE flowing into the air cargo sector",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261224"
+  },
+  "20261224-8": {
+    "title": "UPS and FedEx win additional Hong Kong air traffic rights",
+    "source": "IATA cargo",
+    "domain": "freightwaves.com",
+    "date": "20261224"
+  },
+  "20261224-9": {
+    "title": "UPS to add 20 Boeing freighters to expand global air cargo capacity",
+    "source": "IATA cargo",
+    "domain": "themachinemaker.com",
+    "date": "20261224"
+  },
+  "20261224-10": {
+    "title": "Cathay Cargo carries 8% more freight in first 11 months of 2026",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261224"
   }
 }
