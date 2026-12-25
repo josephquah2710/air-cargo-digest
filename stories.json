@@ -1,64 +1,4 @@
 {
-  "20261124-5": {
-    "title": "Singapore Airlines launches daily A350 Western Sydney flights",
-    "source": "Singapore Airlines Cargo",
-    "domain": "aerosouthpacific.com",
-    "date": "20261124"
-  },
-  "20261124-6": {
-    "title": "Air cargo volumes forecast to grow 2-4% and rates to slide in 2027",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261124"
-  },
-  "20261124-7": {
-    "title": "Global Air Cargo Rates Rise for Seventh Straight Week to $3.49",
-    "source": "IATA cargo",
-    "domain": "globaltrademag.com",
-    "date": "20261124"
-  },
-  "20261124-8": {
-    "title": "Volumes down due to Diwali and US outage while rates build further",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261124"
-  },
-  "20261124-9": {
-    "title": "IATA forum in Geneva focuses on aviation workforce in AI era",
-    "source": "IATA cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261124"
-  },
-  "20261124-10": {
-    "title": "Lufthansa Cargo to bring Frankfurt handling back in house",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261124"
-  },
-  "20261125-1": {
-    "title": "Brussels Airport halts flights for 14 hours in Belgium strike",
-    "source": "\"airspace closure\"",
-    "domain": "thetraveler.org",
-    "date": "20261125"
-  },
-  "20261125-2": {
-    "title": "Belgian air traffic controllers file month-long strike notice",
-    "source": "\"airspace closure\"",
-    "domain": "thetraveler.org",
-    "date": "20261125"
-  },
-  "20261125-3": {
-    "title": "Qatar Airways operates limited flights to and from Doha",
-    "source": "\"airspace closure\"",
-    "domain": "safariindia.com",
-    "date": "20261125"
-  },
-  "20261125-4": {
-    "title": "Singapore Airlines touches down in Western Sydney",
-    "source": "Singapore Airlines Cargo",
-    "domain": "australianaviation.com.au",
-    "date": "20261125"
-  },
   "20261125-5": {
     "title": "Simple Cargo grows without extra staff as automation cuts admin",
     "source": "The Loadstar",
@@ -1798,5 +1738,65 @@
     "source": "Payload Asia",
     "domain": "payloadasia.com",
     "date": "20261224"
+  },
+  "20261225-1": {
+    "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+    "source": "\"airspace closure\"",
+    "domain": "reuters.com",
+    "date": "20261225"
+  },
+  "20261225-2": {
+    "title": "Dubai and Middle East flight disruption: airlines extend route suspensions as Saudi Arabia faces fresh attacks",
+    "source": "Singapore Airlines Cargo",
+    "domain": "cntraveller.in",
+    "date": "20261225"
+  },
+  "20261225-3": {
+    "title": "Singapore Airlines Reports Record Revenue Despite Rising Fuel Costs",
+    "source": "Singapore Airlines Cargo",
+    "domain": "safariindia.com",
+    "date": "20261225"
+  },
+  "20261225-4": {
+    "title": "Global air cargo rates soared 32% in November despite cooling demand",
+    "source": "IATA cargo",
+    "domain": "aa.com.tr",
+    "date": "20261225"
+  },
+  "20261225-5": {
+    "title": "West Asia war boosts India's air cargo growth as freight shifts from sea to air",
+    "source": "IATA cargo",
+    "domain": "livemint.com",
+    "date": "20261225"
+  },
+  "20261225-6": {
+    "title": "Airbus A350F takes flight: a new rival in the freighter market",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261225"
+  },
+  "20261225-7": {
+    "title": "IATA live animal regulations updated for 2027",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261225"
+  },
+  "20261225-8": {
+    "title": "Air Peace First To Attain Risk-Based Recognition, Secures Seventh IOSA Certification",
+    "source": "IATA cargo",
+    "domain": "independent.ng",
+    "date": "20261225"
+  },
+  "20261225-9": {
+    "title": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB",
+    "source": "IATA cargo",
+    "domain": "abcnews.com",
+    "date": "20261225"
+  },
+  "20261225-10": {
+    "title": "US: All air cargo from Turkey to be screened",
+    "source": "IATA cargo",
+    "domain": "en.yenisafak.com",
+    "date": "20261225"
   }
 }
