@@ -1,64 +1,4 @@
 {
-  "20261125-5": {
-    "title": "Simple Cargo grows without extra staff as automation cuts admin",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261125"
-  },
-  "20261125-6": {
-    "title": "Freighters shift to the transpacific as Asia-Europe e-commerce falls",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261125"
-  },
-  "20261125-7": {
-    "title": "High dependency on Middle East jet fuel should be lesson learned for aviation",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261125"
-  },
-  "20261125-8": {
-    "title": "IATA releases new perishable cargo regulations for 2027",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261125"
-  },
-  "20261125-9": {
-    "title": "Envision Energy and IATA launch strategic collaboration on eSAF",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261125"
-  },
-  "20261125-10": {
-    "title": "FIATA continues call for direct air waybill framework review",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261125"
-  },
-  "20261125-11": {
-    "title": "Simple Cargo grows without extra staff as automation cuts admin",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261125"
-  },
-  "20261126-1": {
-    "title": "Dubai and Middle East flight disruption continues as Saudi Arabia confirms another attack",
-    "source": "Singapore Airlines Cargo",
-    "domain": "cntravellerme.com",
-    "date": "20261126"
-  },
-  "20261126-2": {
-    "title": "Pakistan closes multiple air routes",
-    "source": "\"airport closure\"",
-    "domain": "bloompakistan.com",
-    "date": "20261126"
-  },
-  "20261126-3": {
-    "title": "Cathay Cargo pioneers air cargo connection to Hong Kong's Port Community System",
-    "source": "IATA cargo",
-    "domain": "news.cathaypacific.com",
-    "date": "20261126"
-  },
   "20261126-4": {
     "title": "CargoAi's CargoQUALITY unifies air cargo performance monitoring across global networks",
     "source": "IATA cargo",
@@ -1798,5 +1738,65 @@
     "source": "IATA cargo",
     "domain": "en.yenisafak.com",
     "date": "20261225"
+  },
+  "20261226-1": {
+    "title": "Air India expands Mumbai flights due to Pakistan airspace ban",
+    "source": "\"airspace closure\"",
+    "domain": "timesofislamabad.com",
+    "date": "20261226"
+  },
+  "20261226-2": {
+    "title": "IATA: High fuel prices will squeeze airline profit margins despite recovering demand",
+    "source": "IATA cargo",
+    "domain": "longbridge.com",
+    "date": "20261226"
+  },
+  "20261226-3": {
+    "title": "Korean Air Cargo delays leave imports waiting up to 23 hours",
+    "source": "IATA cargo",
+    "domain": "mk.co.kr",
+    "date": "20261226"
+  },
+  "20261226-4": {
+    "title": "UPS to buy 20 Boeing aircraft to boost global air operations",
+    "source": "IATA cargo",
+    "domain": "finance.yahoo.com",
+    "date": "20261226"
+  },
+  "20261226-5": {
+    "title": "Qatar Airways Cargo adds Boeing 777 freighter with dedicated Aerospace livery",
+    "source": "Payload Asia",
+    "domain": "payloadasia.com",
+    "date": "20261226"
+  },
+  "20261226-6": {
+    "title": "FDP Group launches Mexico–Edmonton air cargo service for fresh produce",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261226"
+  },
+  "20261226-7": {
+    "title": "Glasgow Prestwick targets cargo diversification in 2027",
+    "source": "IATA cargo",
+    "domain": "aircargonews.net",
+    "date": "20261226"
+  },
+  "20261226-8": {
+    "title": "NTSB investigates Amazon cargo plane crash that left 5 dead, 5 injured",
+    "source": "IATA cargo",
+    "domain": "abcnews.com",
+    "date": "20261226"
+  },
+  "20261226-9": {
+    "title": "Filipinos urged to reconsider Riyadh flights after airport closure",
+    "source": "\"airport closure\"",
+    "domain": "manilastandard.net",
+    "date": "20261226"
+  },
+  "20261226-10": {
+    "title": "Scan Global: The freight market paradox heading into 2027",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20261226"
   }
 }
