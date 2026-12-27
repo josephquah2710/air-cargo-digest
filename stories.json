@@ -1,52 +1,4 @@
 {
-  "20261126-4": {
-    "title": "CargoAi's CargoQUALITY unifies air cargo performance monitoring across global networks",
-    "source": "IATA cargo",
-    "domain": "sdcexec.com",
-    "date": "20261126"
-  },
-  "20261126-5": {
-    "title": "Singapore Airlines launches daily flights to Australia's newest airport",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261126"
-  },
-  "20261126-6": {
-    "title": "Davidson PR & Communications wins communications mandate for IBS Software",
-    "source": "\"IBS Software\"",
-    "domain": "socialsamosa.com",
-    "date": "20261126"
-  },
-  "20261126-7": {
-    "title": "Smaller forwarders struggle to secure alternative terms under IATA air waybill rules",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261126"
-  },
-  "20261126-8": {
-    "title": "Brazil's biggest air cargo gateway hit by backlog as trucks wait days to unload",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261126"
-  },
-  "20261126-9": {
-    "title": "Global average price of jet fuel falls for fourth consecutive week",
-    "source": "IATA cargo",
-    "domain": "cargofacts.com",
-    "date": "20261126"
-  },
-  "20261126-10": {
-    "title": "Air India targets Rs 6,000 crore cost savings, plans freighter business",
-    "source": "\"airspace closure\"",
-    "domain": "newindianexpress.com",
-    "date": "20261126"
-  },
-  "20261127-1": {
-    "title": "Nvidia halts server shipments to Asian markets as new US export rules bite",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261127"
-  },
   "20261127-2": {
     "title": "Dubai and Middle East flight disruption continues as Saudi Arabia intercepts missile and drone fire",
     "source": "Singapore Airlines Cargo",
@@ -1798,5 +1750,53 @@
     "source": "The Loadstar",
     "domain": "theloadstar.com",
     "date": "20261226"
+  },
+  "20261227-1": {
+    "title": "Russia hands United States a proposal to lift flight restrictions on a reciprocal basis",
+    "source": "\"airspace closure\"",
+    "domain": "aviacionline.com",
+    "date": "20261227"
+  },
+  "20261227-2": {
+    "title": "Why Boeing Hasn't Built A 787 Freighter While Airbus Develops The A350F",
+    "source": "Singapore Airlines Cargo",
+    "domain": "simpleflying.com",
+    "date": "20261227"
+  },
+  "20261227-3": {
+    "title": "DHL outlines logistics challenges in Asia's data centre growth",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261227"
+  },
+  "20261227-4": {
+    "title": "The thief who arrives with the right paperwork",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261227"
+  },
+  "20261227-5": {
+    "title": "Hezbollah loyalists block roads leading to airport in Beirut",
+    "source": "\"airspace closure\"",
+    "domain": "dawn.com",
+    "date": "20261227"
+  },
+  "20261227-6": {
+    "title": "Former Ethiopian Airlines Chief Tewolde GebreMariam Could Earn Up to $6.5 Million a Year at Air India",
+    "source": "Singapore Airlines Cargo",
+    "domain": "stockmarket.et",
+    "date": "20261227"
+  },
+  "20261227-7": {
+    "title": "Are flights to Cuba still running? Havana flights from Florida flew Saturday, but Delta cancelled its pair",
+    "source": "\"airspace closure\"",
+    "domain": "nacionale.com",
+    "date": "20261227"
+  },
+  "20261227-8": {
+    "title": "Miami International Airport Disruption Reroutes Arrivals Dec 26",
+    "source": "\"airport closure\"",
+    "domain": "deeparrival.com",
+    "date": "20261227"
   }
 }
