@@ -1,64 +1,4 @@
 {
-  "20261127-2": {
-    "title": "Dubai and Middle East flight disruption continues as Saudi Arabia intercepts missile and drone fire",
-    "source": "Singapore Airlines Cargo",
-    "domain": "cntravellerme.com",
-    "date": "20261127"
-  },
-  "20261127-3": {
-    "title": "Qatar Airways operates limited flights to and from Doha",
-    "source": "\"airspace closure\"",
-    "domain": "safariindia.com",
-    "date": "20261127"
-  },
-  "20261127-4": {
-    "title": "Pakistan-Afghanistan airspace turns into global aviation hotspot amid Middle Eastern tensions",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261127"
-  },
-  "20261127-5": {
-    "title": "Singapore to build second airport logistics park to boost cargo capacity",
-    "source": "Singapore Airlines Cargo",
-    "domain": "edb.gov.sg",
-    "date": "20261127"
-  },
-  "20261127-6": {
-    "title": "Korean Air upgrades Incheon cargo terminal with automation",
-    "source": "STAT Times",
-    "domain": "stattimes.com",
-    "date": "20261127"
-  },
-  "20261127-7": {
-    "title": "Davidson PR & Communications wins communications mandate for IBS Software and associated ventures",
-    "source": "\"IBS Software\"",
-    "domain": "medianews4u.com",
-    "date": "20261127"
-  },
-  "20261127-8": {
-    "title": "Air cargo demand from AI data centres shows no sign of slowing, SATS CEO says",
-    "source": "IATA cargo",
-    "domain": "reuters.com",
-    "date": "20261127"
-  },
-  "20261127-9": {
-    "title": "Global airfreight rates see seventh consecutive weekly rise",
-    "source": "Singapore Airlines Cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261127"
-  },
-  "20261127-10": {
-    "title": "Norse Atlantic grounds flights, putting transatlantic air cargo capacity at risk",
-    "source": "IATA cargo",
-    "domain": "breakbulk.news",
-    "date": "20261127"
-  },
-  "20261127-11": {
-    "title": "Menzies completes global rollout of MACH cargo platform",
-    "source": "\"CHAMP Cargosystems\" OR CHAMP cargo",
-    "domain": "wisevoter.com",
-    "date": "20261127"
-  },
   "20261128-1": {
     "title": "Lessons from Europe-Asia Airspace Disruptions: A Data-Driven Approach to Airspace Strategy",
     "source": "IATA",
@@ -1798,5 +1738,65 @@
     "source": "\"airport closure\"",
     "domain": "deeparrival.com",
     "date": "20261227"
+  },
+  "20261228-1": {
+    "title": "Unresolved Gulf Airspace Status, Asian Floods and Japan Quake Advisory Complicate Year-End Charter Planning",
+    "source": "\"airspace closure\"",
+    "domain": "avi-go.com",
+    "date": "20261228"
+  },
+  "20261228-2": {
+    "title": "IATA Forecasts 2027 Global Airline Revenue at $1.315 Trillion, Net Margin Just 1.1%",
+    "source": "IATA cargo",
+    "domain": "news.vocofm.com",
+    "date": "20261228"
+  },
+  "20261228-3": {
+    "title": "EU Emissions Trading System Expansion to Cost Airlines EUR 2.4B Annually",
+    "source": "IATA cargo",
+    "domain": "sdcexec.com",
+    "date": "20261228"
+  },
+  "20261228-4": {
+    "title": "EU Ministers Push Back Emissions Trading System Talks To 2027",
+    "source": "IATA cargo",
+    "domain": "aviationweek.com",
+    "date": "20261228"
+  },
+  "20261228-5": {
+    "title": "AOG logistics and engine transport draw investor interest",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261228"
+  },
+  "20261228-6": {
+    "title": "Seven commercial aircraft could enter service in 2027, but will they?",
+    "source": "IATA cargo",
+    "domain": "airdatanews.com",
+    "date": "20261228"
+  },
+  "20261228-7": {
+    "title": "US$1.3bn Cargo Village to anchor Zimbabwe's aviation expansion in 2027",
+    "source": "IATA cargo",
+    "domain": "zbcnews.co.zw",
+    "date": "20261228"
+  },
+  "20261228-8": {
+    "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
+    "source": "IATA cargo",
+    "domain": "en.yna.co.kr",
+    "date": "20261228"
+  },
+  "20261228-9": {
+    "title": "Saudi Arabia flight cancellations: Etihad, Indigo and KLM extend suspensions",
+    "source": "IATA cargo",
+    "domain": "thenationalnews.com",
+    "date": "20261228"
+  },
+  "20261228-10": {
+    "title": "Beirut airport resumes operations after Hezbollah sit-in forces more than 70 flight cancellations",
+    "source": "\"airport closure\"",
+    "domain": "arabianbusiness.com",
+    "date": "20261228"
   }
 }
