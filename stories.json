@@ -1,64 +1,4 @@
 {
-  "20261128-1": {
-    "title": "Lessons from Europe-Asia Airspace Disruptions: A Data-Driven Approach to Airspace Strategy",
-    "source": "IATA",
-    "domain": "iata.org",
-    "date": "20261128"
-  },
-  "20261128-2": {
-    "title": "Dubai and Middle East flight disruption: cancellations continue as Kuwait and Saudi Arabia intercept attacks",
-    "source": "Singapore Airlines Cargo",
-    "domain": "cntravellerme.com",
-    "date": "20261128"
-  },
-  "20261128-3": {
-    "title": "Singapore to build second airport logistics park to boost cargo capacity",
-    "source": "IATA cargo",
-    "domain": "edb.gov.sg",
-    "date": "20261128"
-  },
-  "20261128-4": {
-    "title": "Singapore Airlines hikes Amsterdam flights in early 2027",
-    "source": "Singapore Airlines Cargo",
-    "domain": "mainlymiles.com",
-    "date": "20261128"
-  },
-  "20261128-5": {
-    "title": "GLS launches ONE Record hosting for EzyCargo",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261128"
-  },
-  "20261128-6": {
-    "title": "Lödige Industries completes cargo terminal modernisation for Korean Air at Incheon",
-    "source": "Payload Asia",
-    "domain": "payloadasia.com",
-    "date": "20261128"
-  },
-  "20261128-7": {
-    "title": "Nairobi airspace set for three temporary closures",
-    "source": "\"airspace closure\"",
-    "domain": "5050markets.com",
-    "date": "20261128"
-  },
-  "20261128-8": {
-    "title": "'Black Friday or Red Friday?' Ecommerce air hubs take a capacity hit",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261128"
-  },
-  "20261128-9": {
-    "title": "Air Cargo Heads Back to Sea in 2027 as Gulf Routes Reopen and Rates Decline 10%",
-    "source": "IATA cargo",
-    "domain": "modaes.com",
-    "date": "20261128"
-  },
-  "20261128-10": {
-    "title": "Norse Cargo faces an uncertain future",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261128"
-  },
   "20261129-1": {
     "title": "Lödige Industries completes 'Smart Terminal' transformation for Korean Air at Incheon",
     "source": "IATA cargo",
@@ -1798,5 +1738,65 @@
     "source": "\"airport closure\"",
     "domain": "arabianbusiness.com",
     "date": "20261228"
+  },
+  "20261229-1": {
+    "title": "SIA, Cathay Pacific further extend Middle East flight suspensions",
+    "source": "Singapore Airlines Cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20261229"
+  },
+  "20261229-2": {
+    "title": "American Airlines pauses Cuba flights until at least Jan. 2 after FAA ban",
+    "source": "IATA cargo",
+    "domain": "cnbc.com",
+    "date": "20261229"
+  },
+  "20261229-3": {
+    "title": "China's HH-200 unmanned cargo aircraft completes 500 km flight with cargo onboard",
+    "source": "IATA cargo",
+    "domain": "globaltimes.cn",
+    "date": "20261229"
+  },
+  "20261229-4": {
+    "title": "Singapore's green flight charge starts Friday",
+    "source": "\"SAF levy\"",
+    "domain": "travellingforbusiness.co.uk",
+    "date": "20261229"
+  },
+  "20261229-5": {
+    "title": "Air cargo rates defy slowing demand as AI shipments reshape global trade lanes",
+    "source": "IATA cargo",
+    "domain": "breakbulk.news",
+    "date": "20261229"
+  },
+  "20261229-6": {
+    "title": "Changing priorities of air freight in 2027",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261229"
+  },
+  "20261229-7": {
+    "title": "IATA releases updated Live Animals Regulations",
+    "source": "IATA cargo",
+    "domain": "petage.com",
+    "date": "20261229"
+  },
+  "20261229-8": {
+    "title": "Boeing forecasts 4,010 freighters by 2045",
+    "source": "IATA cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20261229"
+  },
+  "20261229-9": {
+    "title": "Penang airport cargo expected to end the year over 20% higher on AI chip demand",
+    "source": "IATA cargo",
+    "domain": "theedgemalaysia.com",
+    "date": "20261229"
+  },
+  "20261229-10": {
+    "title": "Middle East fuel pressures continue to threaten logistics businesses",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261229"
   }
 }
