@@ -1,70 +1,4 @@
 {
-  "20261129-1": {
-    "title": "Lödige Industries completes 'Smart Terminal' transformation for Korean Air at Incheon",
-    "source": "IATA cargo",
-    "domain": "asianaviation.com",
-    "date": "20261129"
-  },
-  "20261129-2": {
-    "title": "Singapore Airlines adds 3 Amsterdam flights, increasing capacity by 41%",
-    "source": "Singapore Airlines Cargo",
-    "domain": "aviationa2z.com",
-    "date": "20261129"
-  },
-  "20261129-3": {
-    "title": "Nine airlines suspend freighter operations at NMIA amid cargo logjam",
-    "source": "IATA cargo",
-    "domain": "timesofindia.indiatimes.com",
-    "date": "20261129"
-  },
-  "20261129-4": {
-    "title": "Cargo sector seeks a revival: planes now travel packed with roses (and truffles)",
-    "source": "IATA cargo",
-    "domain": "repubblica.it",
-    "date": "20261129"
-  },
-  "20261129-5": {
-    "title": "Bac Ninh: Vietnam's top exporting province and the air cargo opportunity at Gia Binh (GBN)",
-    "source": "IATA cargo",
-    "domain": "routesonline.com",
-    "date": "20261129"
-  },
-  "20261129-6": {
-    "title": "Andhra Pradesh plans India's first bonded airport-port corridor",
-    "source": "IATA cargo",
-    "domain": "businessworld.in",
-    "date": "20261129"
-  },
-  "20261129-7": {
-    "title": "Air cargo screening: why most freight is checked before the airport",
-    "source": "IATA cargo",
-    "domain": "migflug.com",
-    "date": "20261129"
-  },
-  "20261129-8": {
-    "title": "American Airlines Cargo deepens alliance with WFS across eight European nations",
-    "source": "Singapore Airlines Cargo",
-    "domain": "openpr.com",
-    "date": "20261129"
-  },
-  "20261129-9": {
-    "title": "Çelebi Aviation marks 20 years in Hungary, handling over half of Budapest's air cargo",
-    "source": "IATA cargo",
-    "domain": "bbj.hu",
-    "date": "20261129"
-  },
-  "20261129-10": {
-    "title": "Emirates cargo service to Sri Lanka",
-    "source": "IATA cargo",
-    "domain": "english.gossiplankanews.com",
-    "date": "20261129"
-  },
-  "20261130-1": {
-    "title": "Nairobi airspace closure: Two dates Kenya Airways passengers should mark in December",
-    "source": "\"airspace closure\"",
-    "domain": "peopledaily.digital",
-    "date": "20261130"
-  },
   "20261130-2": {
     "title": "Transatlantic rate rises help lift global air cargo spot prices: WorldACD",
     "source": "IATA cargo",
@@ -1798,5 +1732,71 @@
     "source": "Air Cargo Week",
     "domain": "aircargoweek.com",
     "date": "20261229"
+  },
+  "20261230-1": {
+    "title": "Air India implements advanced cargo capacity management system across domestic and international network",
+    "source": "IATA cargo",
+    "domain": "aviationjeta.com",
+    "date": "20261230"
+  },
+  "20261230-2": {
+    "title": "Cuba's airspace curbs: how hard could they hit air cargo?",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261230"
+  },
+  "20261230-3": {
+    "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+    "source": "\"airspace closure\"",
+    "domain": "reuters.com",
+    "date": "20261230"
+  },
+  "20261230-4": {
+    "title": "Moderating AI demand continues to soak up air freight capacity",
+    "source": "IATA cargo",
+    "domain": "joc.com",
+    "date": "20261230"
+  },
+  "20261230-5": {
+    "title": "Blocked airline funds add to financial pressure",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20261230"
+  },
+  "20261230-6": {
+    "title": "IATA: Why African aviation needs complete business overhaul",
+    "source": "IATA cargo",
+    "domain": "newtelegraphng.com",
+    "date": "20261230"
+  },
+  "20261230-7": {
+    "title": "Air cargo delay: predictable, but rarely measured",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20261230"
+  },
+  "20261230-8": {
+    "title": "Navi Mumbai reaches almost 45,000 tonnes in first year of operations",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20261230"
+  },
+  "20261230-9": {
+    "title": "Etihad, China Eastern expand joint venture to new gateways in China, Africa",
+    "source": "Singapore Airlines Cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20261230"
+  },
+  "20261230-10": {
+    "title": "Afghan state-owned airline buys three cargo planes from China amid Pakistan trade disruption",
+    "source": "IATA cargo",
+    "domain": "arabnews.pk",
+    "date": "20261230"
+  },
+  "20261230-11": {
+    "title": "Air India implements advanced cargo capacity management system across domestic and international network",
+    "source": "IATA cargo",
+    "domain": "aviationjeta.com",
+    "date": "20261230"
   }
 }
