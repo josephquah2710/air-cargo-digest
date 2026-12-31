@@ -1,64 +1,4 @@
 {
-  "20261130-2": {
-    "title": "Transatlantic rate rises help lift global air cargo spot prices: WorldACD",
-    "source": "IATA cargo",
-    "domain": "tradearabia.com",
-    "date": "20261130"
-  },
-  "20261130-3": {
-    "title": "Boeing sees intra-Asia air cargo traffic growing nearly 6% annually over next 20 years",
-    "source": "IATA cargo",
-    "domain": "thesun.my",
-    "date": "20261130"
-  },
-  "20261130-4": {
-    "title": "AI Demand Lifts Air Cargo as Markets Sell Off",
-    "source": "IATA cargo",
-    "domain": "wisevoter.com",
-    "date": "20261130"
-  },
-  "20261130-5": {
-    "title": "Air cargo rates from Africa run 35% above last year",
-    "source": "IATA cargo",
-    "domain": "newsghana.com.gh",
-    "date": "20261130"
-  },
-  "20261130-6": {
-    "title": "The Loadstar News in Brief Podcast, Week 47: Pre-CNY contracting and DAWB woes",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261130"
-  },
-  "20261130-7": {
-    "title": "Navi Mumbai airport cargo crisis: 9 airlines suspend freighter operations, 1,000 tonnes daily capacity hit",
-    "source": "Singapore Airlines Cargo",
-    "domain": "moneycontrol.com",
-    "date": "20261130"
-  },
-  "20261130-8": {
-    "title": "Emirates bolsters cargo transport service from South America",
-    "source": "IATA cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261130"
-  },
-  "20261130-9": {
-    "title": "Emirates, Etihad A380s face EASA wing spar inspections",
-    "source": "IATA cargo",
-    "domain": "bangladeshmonitor.com.bd",
-    "date": "20261130"
-  },
-  "20261130-10": {
-    "title": "Air India Turnaround: Board Determined to See Revamp Through Despite Rs 22,000 Crore Loss",
-    "source": "\"airspace closure\"",
-    "domain": "theopenpress.in",
-    "date": "20261130"
-  },
-  "20261201-1": {
-    "title": "Transatlantic and Asia-US lanes drive air cargo rate surge",
-    "source": "STAT Times",
-    "domain": "stattimes.com",
-    "date": "20261201"
-  },
   "20261201-2": {
     "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
     "source": "The Loadstar",
@@ -1798,5 +1738,65 @@
     "source": "IATA cargo",
     "domain": "aviationjeta.com",
     "date": "20261230"
+  },
+  "20261231-1": {
+    "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+    "source": "\"airspace closure\"",
+    "domain": "reuters.com",
+    "date": "20261231"
+  },
+  "20261231-2": {
+    "title": "Kuwait Civil Aviation: air navigation resumes after temporary airspace closure",
+    "source": "\"airspace closure\"",
+    "domain": "kuna.net.kw",
+    "date": "20261231"
+  },
+  "20261231-3": {
+    "title": "Qatar Airways operates limited flights to and from Doha",
+    "source": "\"airspace closure\"",
+    "domain": "safariindia.com",
+    "date": "20261231"
+  },
+  "20261231-4": {
+    "title": "Cargo, charter flights return to Havana after US military strikes",
+    "source": "Singapore Airlines Cargo",
+    "domain": "straitstimes.com",
+    "date": "20261231"
+  },
+  "20261231-5": {
+    "title": "Global airfreight rates fall 11 percent as peak season ends",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261231"
+  },
+  "20261231-6": {
+    "title": "Cleaner jet fuel works. Now there has to be enough of it",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261231"
+  },
+  "20261231-7": {
+    "title": "Can HSIA Third Terminal transform Bangladesh into regional cargo hub?",
+    "source": "Singapore Airlines Cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20261231"
+  },
+  "20261231-8": {
+    "title": "Air India introduces specialised pharma cargo service in India",
+    "source": "STAT Times",
+    "domain": "stattimes.com",
+    "date": "20261231"
+  },
+  "20261231-9": {
+    "title": "Ethiopian Airlines to manage Mozambique national carrier",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20261231"
+  },
+  "20261231-10": {
+    "title": "Chicago Rockford aims to maintain momentum in 2027",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20261231"
   }
 }
