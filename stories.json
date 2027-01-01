@@ -1,64 +1,4 @@
 {
-  "20261201-2": {
-    "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261201"
-  },
-  "20261201-3": {
-    "title": "The AI data centre boom is giving airfreight a powerful new source of growth",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261201"
-  },
-  "20261201-4": {
-    "title": "APAC demand and rates remain high, but no seasonal peak",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261201"
-  },
-  "20261201-5": {
-    "title": "European airlines face winter reckoning as fuel costs threaten weaker carriers",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261201"
-  },
-  "20261201-6": {
-    "title": "Air Cargo Demand Up 4.6% in October - IATA",
-    "source": "IATA",
-    "domain": "iata.org",
-    "date": "20261201"
-  },
-  "20261201-7": {
-    "title": "IATA seeks ministry intervention over Mumbai airport slot cuts, warns of diplomatic fallout",
-    "source": "IATA cargo",
-    "domain": "indianaviationnews.net",
-    "date": "20261201"
-  },
-  "20261201-8": {
-    "title": "Lufthansa Cargo to gradually resume Navi Mumbai freighter flights",
-    "source": "Air Cargo News",
-    "domain": "aircargonews.net",
-    "date": "20261201"
-  },
-  "20261201-9": {
-    "title": "Cargolux to launch regular cargo flights from Navoi International Airport",
-    "source": "Singapore Airlines Cargo",
-    "domain": "kun.uz",
-    "date": "20261201"
-  },
-  "20261201-10": {
-    "title": "Hactl sets new record with 84.1-tonne shipment",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261201"
-  },
-  "20261202-1": {
-    "title": "Freightos Pay integrated into Air Canada Cargo",
-    "source": "IATA cargo",
-    "domain": "prnewswire.com",
-    "date": "20261202"
-  },
   "20261202-2": {
     "title": "Escalating Ukrainian drone attacks shrink traffic at Moscow airports",
     "source": "\"airport closure\"",
@@ -1798,5 +1738,65 @@
     "source": "Air Cargo News",
     "domain": "aircargonews.net",
     "date": "20261231"
+  },
+  "20270101-1": {
+    "title": "Mideast conflict reshapes global aviation as passenger flows shift, costs mount",
+    "source": "Singapore Airlines Cargo",
+    "domain": "english.news.cn",
+    "date": "20270101"
+  },
+  "20270101-2": {
+    "title": "Airlines resume flights over Cuba after military strikes disrupt air traffic",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20270101"
+  },
+  "20270101-3": {
+    "title": "Global Logistics In 2027: New Routes And Shifting Costs",
+    "source": "IATA cargo",
+    "domain": "forbesmiddleeast.com",
+    "date": "20270101"
+  },
+  "20270101-4": {
+    "title": "ECS: A year of challenges and opportunities",
+    "source": "IATA cargo",
+    "domain": "aircargonews.net",
+    "date": "20270101"
+  },
+  "20270101-5": {
+    "title": "Forwarders warned over customs liability as US enforcement bites",
+    "source": "The Loadstar",
+    "domain": "theloadstar.com",
+    "date": "20270101"
+  },
+  "20270101-6": {
+    "title": "IATA: Why African aviation needs complete business overhaul",
+    "source": "IATA cargo",
+    "domain": "aviationmetric.com",
+    "date": "20270101"
+  },
+  "20270101-7": {
+    "title": "Turkish Airlines triples its A350F order and lifts A350-1000 total to 40",
+    "source": "Singapore Airlines Cargo",
+    "domain": "air-journal.fr",
+    "date": "20270101"
+  },
+  "20270101-8": {
+    "title": "Atlas Air secures 20 Airbus A350F freighters",
+    "source": "IATA cargo",
+    "domain": "safariindia.com",
+    "date": "20270101"
+  },
+  "20270101-9": {
+    "title": "TAP Air Cargo breaks annual freight record",
+    "source": "IATA cargo",
+    "domain": "aircargoweek.com",
+    "date": "20270101"
+  },
+  "20270101-10": {
+    "title": "Air India introduces dedicated cargo product for large-scale events",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20270101"
   }
 }
