@@ -1,46 +1,4 @@
 {
-  "20261202-2": {
-    "title": "Escalating Ukrainian drone attacks shrink traffic at Moscow airports",
-    "source": "\"airport closure\"",
-    "domain": "reuters.com",
-    "date": "20261202"
-  },
-  "20261202-3": {
-    "title": "Technology alone is not the answer as GSSAs respond to changing markets",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261202"
-  },
-  "20261202-4": {
-    "title": "IATA: Air cargo demand up 4.6% in October",
-    "source": "IATA",
-    "domain": "airlines.iata.org",
-    "date": "20261202"
-  },
-  "20261202-5": {
-    "title": "AI cargo boom exposes ground handling capacity constraints in Taiwan",
-    "source": "IATA cargo",
-    "domain": "aviationpros.com",
-    "date": "20261202"
-  },
-  "20261202-6": {
-    "title": "Transatlantic rate rises help lift global spot prices",
-    "source": "Air Cargo Week",
-    "domain": "aircargoweek.com",
-    "date": "20261202"
-  },
-  "20261202-7": {
-    "title": "Emirates, Lufthansa, others suspend Navi Mumbai airport cargo flights over delays",
-    "source": "IATA cargo",
-    "domain": "indianexpress.com",
-    "date": "20261202"
-  },
-  "20261202-8": {
-    "title": "Shifting trade flows bring airfreight opportunities for East Africa",
-    "source": "The Loadstar",
-    "domain": "theloadstar.com",
-    "date": "20261202"
-  },
   "20261202-9": {
     "title": "SIA to pump another S$1.2 billion into Air India",
     "source": "Singapore Airlines Cargo",
@@ -1798,5 +1756,47 @@
     "source": "Air Cargo Week",
     "domain": "aircargoweek.com",
     "date": "20270101"
+  },
+  "20270102-1": {
+    "title": "Etihad Airways partners with Databricks to accelerate AI adoption across airline operations",
+    "source": "Singapore Airlines Cargo",
+    "domain": "futuretravelexperience.com",
+    "date": "20270102"
+  },
+  "20270102-2": {
+    "title": "Singapore Implements Sustainable Aviation Fuel Levy",
+    "source": "\"SAF levy\"",
+    "domain": "avweb.com",
+    "date": "20270102"
+  },
+  "20270102-3": {
+    "title": "JetBlue plane's nose gear collapses while landing at Fort Lauderdale airport",
+    "source": "\"airport closure\"",
+    "domain": "fox13news.com",
+    "date": "20270102"
+  },
+  "20270102-4": {
+    "title": "Former Air India chief calls for intervention as Indian airlines come under pressure",
+    "source": "Air Cargo Week",
+    "domain": "aircargoweek.com",
+    "date": "20270102"
+  },
+  "20270102-5": {
+    "title": "Allied Aviation aims to capitalise on India's evolving air cargo market",
+    "source": "Air Cargo News",
+    "domain": "aircargonews.net",
+    "date": "20270102"
+  },
+  "20270102-6": {
+    "title": "Qatar Airways Cargo adds B777 freighter with aerospace-themed livery",
+    "source": "Singapore Airlines Cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20270102"
+  },
+  "20270102-7": {
+    "title": "US-Bangla launches third Malaysian route with direct Johor Bahru flights",
+    "source": "Singapore Airlines Cargo",
+    "domain": "bangladeshmonitor.com.bd",
+    "date": "20270102"
   }
 }
